@@ -1,0 +1,166 @@
+*{  
+    margin: 0;
+    padding: 0;
+    color:white
+}
+
+body{
+    background-color: #001;
+    display: flex;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 10px;
+    text-transform: capitalize;
+}
+
+.img-box{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    flex-shrink: 0;
+}
+
+.img-box img{
+    width: 100%;
+}
+
+.menu{
+    background-color: #123;
+    width: 48px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+}
+
+ .menu ul{
+    font-size: 20px;
+    font-family: cursive;
+    position: relative;
+    list-style: none;
+    height: 95%;
+}
+
+ .menu ul li a{
+    list-style: none;
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    transition: 1s;
+}
+
+.menu ul li a:hover, .active{
+    background-color: #ffffff55;
+}
+
+.menu:hover{
+    width: 260px;
+    transition: 1s;
+}
+
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    
+}
+
+.log-out a{
+   background-color: red 
+}
+
+.content{
+    width: 100%;
+    margin: 10px;
+    margin-left: 88px; /* 48px (menu width) + 20px (menu padding) * 2 */
+}
+
+.titel-info{
+    background-color:rgb(101, 101, 238);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 8px;
+    margin: 10px 0;
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 20px;
+}
+
+.data-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.data-info .box{
+    height: 150px;
+    background-color: #123;
+    flex-basis: 150px;
+    flex-grow: 1;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.data-info .box:hover{
+    background-color: #ffffff55;
+}
+
+.data-info .box i{
+    font-size: 40px;
+}
+.data-info .box .data-info{
+    text-align: center;
+}
+.data-info .box .data-info, span{
+    font-size: 30px;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    border-spacing: 8px;
+    height: 100px;
+    overflow: scroll;
+}
+
+td,th{
+    background-color: #123;
+    height: 40px;
+    border-radius: 8px;
+}
+th{
+    background-color: #0180ff;
+}
+td:hover{
+    background-color: #ffffff55;
+}
+.price, .count{
+    padding: 6px;
+    border-radius: 6px;
+}
+.price{
+    background-color: green;
+}
+.count{
+    background-color: gold;
+    color: #001;
+}
